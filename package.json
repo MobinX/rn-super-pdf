@@ -1,0 +1,43 @@
+{
+  "name": "rn-super-pdf",
+  "version": "0.1.0",
+  "description": "Advanced PDF viewer for React Native using PDFium with text selection, highlighting, and gesture support",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module",
+    "open:ios": "xed example/ios",
+    "open:android": "open -a \"Android Studio\" example/android"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "rn-super-pdf",
+    "RnSuperPdf"
+  ],
+  "repository": "https://github.com/MobinX/rn-super-pdf",
+  "bugs": {
+    "url": "https://github.com/MobinX/rn-super-pdf/issues"
+  },
+  "author": "Mobinx <mobin0219@gmail.com> (https://github.com/MobinX)",
+  "license": "MIT",
+  "homepage": "https://github.com/MobinX/rn-super-pdf#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "expo-module-scripts": "^5.0.8",
+    "expo": "^54.0.27",
+    "react-native": "0.81.5"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
